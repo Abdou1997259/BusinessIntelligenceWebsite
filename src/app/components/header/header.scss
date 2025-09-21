@@ -7,16 +7,13 @@ header {
    z-index: 5000;
    width: 100%;
 
-  .start-header {
-    background-color: $primary-color;
-    height: 30px;
-  }
+
 
   nav {
     border-radius: 30px;
     width: calc(100% - 150px);
     margin:0 auto;
-    background-color: white;
+    background-color: $color-accent-light;
     opacity: 0.7;
     display: flex;
     justify-content: space-around;
@@ -33,10 +30,15 @@ header {
         .logo-sub-header{
           font-size:23px
         }
-        .logo-sub-header span{
-          color:$primary-color;
+        .logo-sub-header span:first-child{
+          color:$color-core-turquoise;
           font-weight: bold;
         }
+        .logo-sub-header span:nth-child(2){
+          color:$color-accent-dark;
+          font-weight: bold;
+        }
+
         .logo-small-sub-header{
           font-size:13px
 
@@ -63,23 +65,24 @@ header {
         align-items: center;
         .nav-link-action {
           text-decoration: none;
-          color: $primary-color;
+          color: $color-core-dark-blue;
+          font-weight: bold;
           font-size: 22px;
           font-weight: 400;
           &:hover {
-            color: $secondary-color
+            color:$color-core-turquoise;
           }
         }
         &:has(.nav-link-action:hover){
-            color: $primary-color;
+            color: $color-core-turquoise;
         }
         &.selected {
-          background-color: $primary-color;
+          background-color:$color-core-dark-blue;
           border-radius: 20px;
 
         }
         &.selected .nav-link-action{
-          color:white
+          color:$color-accent-light
         }
       }
     }

@@ -1,3 +1,26 @@
-$primary-color:#438934;
-$secondary-color:#EEE;
-$word-color:#777
+// ===============================
+// Core Colors (ألوان الهوية الرئيسية)
+// ===============================
+$color-core-dark-blue: #183E7A;  // الثقة والاحترافية
+$color-core-turquoise: #1DBADF;  // الحيوية والابتكار
+
+// ===============================
+// Shades & Tints (التدرجات)
+// ===============================
+$color-shade-blue: #2855A3;
+$color-shade-navy: #0F2952;
+$color-tint-light-turquoise: #6FD4EC;
+$color-tint-dark-turquoise: #1393AD;
+
+// ===============================
+// Complementary Colors (الألوان المكملة)
+// ===============================
+$color-complement-orange: #E67A2E; // CTA / التنبيهات
+$color-complement-red: #DF4B1D;
+
+// ===============================
+// Accent / Support Colors (الألوان الثانوية)
+// ===============================
+$color-accent-light: #F2F2F2;
+$color-accent-grey: #B0B0B0;
+$color-accent-dark: #222222;
