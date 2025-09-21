@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-
+import{faBuilding}from '@fortawesome/free-regular-svg-icons'
 @Component({
   selector: 'app-our-vision',
   standalone: false,
@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './our-vision.scss'
 })
 export class OurVision {
-
+faBuilding=faBuilding
 }

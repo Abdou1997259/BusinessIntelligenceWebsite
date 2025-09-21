@@ -10,7 +10,7 @@ import { Contactus } from './components/contactus/contactus';
 import { Aboutus } from './components/aboutus/aboutus';
 import { Services } from './components/services/services';
 import { OurVision } from './components/our-vision/our-vision';
-
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 @NgModule({
   declarations: [
     App,
@@ -20,11 +20,13 @@ import { OurVision } from './components/our-vision/our-vision';
     Contactus,
     Aboutus,
     Services,
-    OurVision
+    OurVision,
+
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FontAwesomeModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),
